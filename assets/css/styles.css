@@ -1,0 +1,320 @@
+/* Main Styles */
+body {
+  background: linear-gradient(
+    135deg,
+    #ff9a9e 0%,
+    #fecfef 25%,
+    #e0c3fc 50%,
+    #8ec5fc 75%,
+    #ffecd2 100%
+  );
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #333;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(
+    135deg,
+    #ff6b9d 0%,
+    #c44569 50%,
+    #8b5cf6 100%
+  ) !important;
+  border-bottom: none;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #ffffff !important;
+}
+
+.nav-link:hover {
+  color: #ffd700 !important;
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+  border: none;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%);
+}
+
+.btn-outline-primary {
+  border: 2px solid #ff6b9d;
+  color: #ff6b9d;
+}
+
+.btn-outline-primary:hover {
+  background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+  color: #ffffff;
+}
+
+/* Cards */
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  border: 2px solid #ff6b9d;
+  color: #333;
+  box-shadow: 0 10px 30px rgba(255, 107, 157, 0.2);
+  border-radius: 15px;
+}
+
+.card-header {
+  background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+  border-bottom: none;
+  color: #ffffff;
+}
+
+/* Alerts */
+.alert {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+  border: 2px solid #ff6b9d;
+  color: #333;
+}
+
+.alert-info {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  color: white;
+}
+
+.alert-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  border: none;
+  color: white;
+}
+
+.alert-warning {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  border: none;
+  color: white;
+}
+
+.alert-danger {
+  background: linear-gradient(135deg, #eb3349 0%, #f45c43 100%);
+  border: none;
+  color: white;
+}
+
+/* Lists */
+.list-group-item {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #ff6b9d;
+  color: #333;
+}
+
+.list-group-item:hover {
+  background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+  color: #ffffff;
+}
+
+/* Tables */
+.table {
+  color: #333;
+}
+
+.table thead th {
+  background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+  color: #ffffff;
+}
+
+/* Forms */
+.form-control {
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid #ff6b9d;
+  color: #333;
+}
+
+.form-control:focus {
+  background: rgba(255, 255, 255, 1);
+  border-color: #c44569;
+  color: #333;
+  box-shadow: 0 0 0 0.25rem rgba(255, 107, 157, 0.25);
+}
+
+.form-select {
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid #ff6b9d;
+  color: #333;
+}
+
+.form-select:focus {
+  background: rgba(255, 255, 255, 1);
+  border-color: #c44569;
+  color: #333;
+  box-shadow: 0 0 0 0.25rem rgba(255, 107, 157, 0.25);
+}
+
+/* Dropdown */
+.dropdown-menu {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+  border: 2px solid #ff6b9d;
+}
+
+.dropdown-item {
+  color: #333;
+}
+
+.dropdown-item:hover {
+  background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+  color: #ffffff;
+}
+
+/* Links */
+a {
+  color: #ff6b9d;
+}
+
+a:hover {
+  color: #c44569;
+}
+
+/* Badge */
+.badge {
+  font-weight: 500;
+}
+
+/* Login Page Styles */
+.login-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 9998;
+}
+
+.login-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  max-width: 450px;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.login-card {
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+  border: none;
+  animation: zoomIn 0.4s ease-out;
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.login-header {
+  background: linear-gradient(135deg, #ff6b9d 0%, #c44569 50%, #ff9a9e 100%);
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.login-icon {
+  font-size: 4rem;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.login-title {
+  color: white;
+  font-weight: bold;
+  margin: 0;
+}
+
+.login-body {
+  padding: 40px 30px;
+  background: #fff;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #c44569;
+}
+
+.btn-login {
+  background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+  color: white;
+}
+
+/* Studies Card Styles */
+.study-card {
+  transition: all 0.3s ease;
+  border: 1px solid #ff9a9e;
+  border-radius: 12px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.study-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(255, 107, 157, 0.3);
+  border-color: #ff6b9d;
+}
+
+.study-badge {
+  background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+}
+
+.study-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid #ffe4e8;
+}
+
+/* Footer Styles */
+.footer-alert {
+  background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+  border: none;
+  color: white;
+}
+
+.footer-alert h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.footer-alert p {
+  font-size: 0.9rem;
+  opacity: 0.95;
+}
